@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Primeiro Site</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="header">
+    <nav class="navbar">
+
+      <div class="logo">MeuSite</div>
+
+      <!-- Botão mobile -->
+      <button class="hamburger" id="hamburger">
+        ☰
+      </button>
+
+      <ul class="nav-list" id="nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero" id="home">
+      <h1>Crie seu primeiro site</h1>
+      <p>HTML e CSS na prática — construindo do zero!</p>
+      <a href="#sobre" class="btn">Começar</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- SOBRE -->
+    <section class="sobre" id="sobre">
+      <h2>Sobre Mim</h2>
+      <p>
+        Sou um desenvolvedor aprendendo HTML e CSS na prática.
+        Este é meu primeiro site completo, construído com flexbox,
+        grid e responsividade.
+      </p>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="servicos" id="servicos">
+      <h2>Serviços</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Web Design</h3>
+          <p>Criação de interfaces modernas e responsivas.</p>
+        </div>
+
+        <div class="card">
+          <h3>Desenvolvimento</h3>
+          <p>Sites rápidos, organizados e bem estruturados.</p>
+        </div>
+
+        <div class="card">
+          <h3>Manutenção</h3>
+          <p>Atualizações e melhorias contínuas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contato" id="contato">
+      <h2>Contato</h2>
+      <form class="form">
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu email" required>
+        <textarea placeholder="Sua mensagem" required></textarea>
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <p>&copy; 2025 Meu Primeiro Site — Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Script do menu mobile -->
+  <script>
+    const btn = document.getElementById("hamburger");
+    const menu = document.getElementById("nav-list");
+
+    btn.addEventListener("click", () => {
+      menu.classList.toggle("active");
+    });
+  </script>
+
+</body>
+</html>

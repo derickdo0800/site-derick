@@ -1,0 +1,188 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #fafafa;
+    line-height: 1.6;
+  }
+  
+  a { text-decoration: none; color: inherit; }
+  
+  /* NAVBAR */
+  .header {
+    background: url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1500&q=80')
+      center/cover no-repeat;
+    color: white;
+    padding-bottom: 80px;
+    
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+  }
+  
+  /* Menu desktop escondido no mobile */
+  .nav-list {
+    list-style: none;
+    display: none;
+    gap: 20px;
+  }
+  
+  .nav-list li a {
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .nav-list li a:hover {
+    color: #ddd;
+  }
+  
+  .hamburger {
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+  
+  /* Menu ativo no mobile */
+  .nav-list.active {
+    display: flex;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    border-radius: 8px;
+  }
+  
+  /* HERO */
+  .hero {
+    background: url('img-rick.jpg') center/cover no-repeat;
+    text-align: center;
+    padding: 150px 20px;
+    color: white;
+}
+
+/* Deixar o texto legível */
+.hero h1,
+.hero p {
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+  
+  .hero h1 {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+  }
+  
+  .btn {
+    background: #4a90e2;
+    padding: 12px 24px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    background: #3c78bb;
+  }
+  
+  /* SEÇÕES GERAIS */
+  section {
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  /* SERVIÇOS */
+  .cards {
+    display: grid;
+    gap: 20px;
+  }
+  
+  .card {
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  }
+  
+  /* CONTATO */
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: auto;
+  }
+  
+  .form input,
+  .form textarea {
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    font-size: 1rem;
+  }
+  
+  .form textarea {
+    resize: none;
+    height: 120px;
+  }
+  
+  /* RODAPÉ */
+  .footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+  }
+  
+  /* -----------------------------
+     DESKTOP (largura maior)
+  --------------------------------*/
+  @media (min-width: 768px) {
+  
+    .nav-list {
+      display: flex;
+    }
+  
+    .hamburger {
+      display: none;
+    }
+  
+    .cards {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  
+    .hero h1 {
+      font-size: 3rem;
+    }
+  }
+  
