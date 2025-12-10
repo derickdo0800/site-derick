@@ -28,17 +28,76 @@
     justify-content: space-between;
     align-items: center;
     padding: 20px;
-  }
+  }/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: #fafafa;
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* NAVBAR */
+.header {
+  background: url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1500&q=80')
+    center/cover no-repeat;
+  color: white;
+  padding-bottom: 80px;
   
-  .logo {
-    font-size: 1.6rem;
-    font-weight: bold;
-  }
-  
-  /* Menu desktop escondido no mobile */
-  .nav-list {
-    list-style: none;
-    display: none;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+/* Menu desktop escondido no mobile */
+.nav-list {
+  list-style: none;
+  display: none;
+  gap: 20px;
+}
+
+.nav-list li a {
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-list li a:hover {
+  color: #ddd;
+}
+
+.hamburger {
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Menu ativo no mobile */
+.nav-list.active {
+  display: flex;
+  flex-direction: column;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  position: absolute;
+  top: 70px;
+  right: 20px;
     gap: 20px;
   }
   
@@ -73,15 +132,102 @@
   
   /* HERO */
   .hero {
-    background: url('img-rick.jpg') center/cover no-repeat;
+    position: relative;
     text-align: center;
     padding: 150px 20px;
     color: white;
+  }
+  .hero-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300px;     /* tamanho do quadrado */
+    height: 300px;
+    transform: translate(-50%, -50%);
+    background: url('img-rick.jpg') center/cover no-repeat;
+    border-radius: 15px;
+    opacity: 0.35;    /* deixa ver o texto */
+    z-index: 0;       /* fica atrás */
+  }
+  
+  .hero h1,
+  .hero p,
+  .hero .btn {
+    position: relative;
+    z-index: 2;       /* texto fica por cima */
+  }
+  
+  
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-/* Deixar o texto legível */
-.hero h1,
-.hero p {
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: #fafafa;
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* NAVBAR */
+.header {
+  background: url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1500&q=80')
+    center/cover no-repeat;
+  color: white;
+  padding-bottom: 80px;
+  
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+/* Menu desktop escondido no mobile */
+.nav-list {
+  list-style: none;
+  display: none;
+  gap: 20px;
+}
+
+.nav-list li a {
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-list li a:hover {
+  color: #ddd;
+}
+
+.hamburger {
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Menu ativo no mobile */
+.nav-list.active {
+  display: flex;
+  flex-direction: column;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  position: absolute;
+  top: 70px;
+  right: 20px;
     text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
 }
 
